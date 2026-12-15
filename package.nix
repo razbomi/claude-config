@@ -6,11 +6,11 @@
 }:
 
 let
-  version = "2.1.346";
+  version = "2.1.347";
 
   hashes = {
-    darwin-arm64 = "65f4f3b6c732e4207d2aec33a56242f7d56174de531c76ac7ac5af402dc62136";
-    darwin-x64 = "f82a20200d901a49b42fcfba618eabcce33c6f51858f96220ab3c6634bc63fba";
+    darwin-arm64 = "5dc9dac5dede526b8c9fc7b8cceebc3c8b731f0bf705ba59b569897412894e57";
+    darwin-x64 = "39cf563e114bd99f1fddda6e12cd0732e2ca608aceafbe345ecfd48449dbea48";
   };
 
   platform =
